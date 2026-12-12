@@ -6,17 +6,17 @@
 
 <h2>Tecnologias utilizadas</h2>
 <ul>
-    <li><strong>Pytohn v3.13.3</strong>: Compatível para analisar, processar, visualizar e interpretar dados com as blibiotecas/<i>frameworks</i> corretos;</li>
+    <li><strong>Python v3.13.3</strong>: Compatível para analisar, processar, visualizar e interpretar dados com as bibliotecas/<i>frameworks</i> corretos;</li>
     <br>
     <li><strong>Pandas v2.2.3</strong>: Manipulação e análise de dados em tabelas (DataFrames);</li>
     <br>
     <li><strong>Numpy v2.2.6</strong>: Cálculos numéricos e manipulação de arrays multidimensionais;</li>
     <br>
-    <li><strong>PostegreSQL v17.5</strong>: Banco de dados relacional robusto, open source e muito usado em aplicações profissionais;</li>
+    <li><strong>PostgreSQL v17.5</strong>: Banco de dados relacional robusto, open source e muito usado em aplicações profissionais;</li>
     <br>
     <li><strong>Psycopg2_binary v2.9.10</strong>: Driver para conectar e interagir com bancos de dados PostgreSQL;</li>
     <br>
-    <li><strong>Streamlit v1.45.1</strong>:Framework para criar interfaces web interativas voltadas a análise de dados;</li>
+    <li><strong>Streamlit v1.45.1</strong>: Framework para criar interfaces web interativas voltadas a análise de dados;</li>
     <br>
     <li><strong>Streamlit_extras v0.6.0</strong>: Conjunto de componentes prontos para enriquecer apps Streamlit;</li>
     <br>
@@ -47,14 +47,14 @@ PROJETO_FINAL_SENAI/
 │   ├── esqueleto.py                       # script da seção da análise dos dados de músicas
 │   └── plane.py                           # script da seção da análise dos dados de aviação
 │   
-├── scripts/                               # contém querys SQL
+├── scripts/                               # contém as consultas SQL
 │   ├── anac/
 │   │   ├── create_tables.sql
 │   │   └── views.sql
 │   └── spotify/
 │       └── create_tables_spotify.sql
 │
-├── utils/                                 # contém scripts úteis para funcionamnetos dos demais scritps
+├── utils/                                 # contém scripts úteis para o funcionamento dos demais scripts
 │   ├── anac/
 │   │   ├── analise.py
 │   │   ├── database.py
@@ -64,7 +64,7 @@ PROJETO_FINAL_SENAI/
 │       ├── analise_spotify.py
 │       └── database.py
 │
-├── dependencias.txt                       # arquivo descritivo sobre as dependências da aplicação   
+├── depedencias.txt                       # arquivo descritivo sobre as dependências da aplicação   
 │    
 └── main.py                                # script principal da aplicação
 </pre>
@@ -74,31 +74,21 @@ PROJETO_FINAL_SENAI/
 
 <hr>
 
-<h2>Funcionalidades</h2>
-<p>Pendente...</p>
-<!--<h3>[título da funcionalidade]</h3>
-<img src="caminho/relativo/do/arquivo.gif" alt="texto alternativo"/>
-<ul>
-  <li>[descrição da(s) funcionalidade(s)]</li>
-</ul>-->
-
-<hr>
-
 <h2>Como rodar esse projeto em seu ambiente</h2>
 
-<h3>Pré-requisitos:</h3>
+<h3>Pré-requisitos</h3>
 <ul>
   <li>Python v3.13.3 ou superior</li>
-  <li>PostegreSQL v17.5 ou superior</li>
+  <li>PostgreSQL v17.5 ou superior</li>
   <li>Git instalado</li>
   <li>Navegador moderno (Chrome, Firefox, etc.)</li>
 </ul>
 
-<h3>Passo a passo:</h3>
+<h3>Passo a passo</h3>
 <ol>
 
   <li>
-    <strong>Instale o Git (caso não possuir)</strong><br>
+    <strong>Instale o Git (se ainda não tiver)</strong><br>
     Acesse: <a href="https://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a><br>
     Baixe e instale conforme seu sistema operacional.<br>
     Verifique a instalação com:
@@ -107,36 +97,36 @@ PROJETO_FINAL_SENAI/
 
   <li>
     <strong>Clone o repositório do projeto</strong>
-    <pre><code>git clone https://github.com/MatheusVenturaNellessen/projeto_final_senai.git
-cd seu/repositorio</code></pre>
+    <pre><code>git clone https://github.com/LeoXP890/Analise-ANAC-SPOTIFY-.git
+cd Analise-ANAC-SPOTIFY-</code></pre>
   </li>
 
   <li>
     <strong>Instale as dependências do projeto</strong><br>
     <pre><code>pip install psycopg2-binary streamlit pandas numpy sqlalchemy matplotlib plotly folium streamlit-folium Pillow streamlit-extras</code></pre>
-    (Os detalhes das depedências do projeto estão em <a href="./depedencias.txt">depedencias.txt</a>.)
+    (Os detalhes das dependências do projeto estão em <a href="./depedencias.txt">depedencias.txt</a>.)
   </li>
 
   <li>
     <ol>
       <li>
-        <strong>Instale o PostegreSQL (caso não possuir)</strong><br>
+        <strong>Instale o PostgreSQL (se ainda não tiver)</strong><br>
         Acesse: <a href="https://www.postgresql.org/download/">postgresql.org/download</a><br>
         Baixe e instale conforme seu sistema operacional.
       </li>
       <li>
-        <strong>Instale o pgAdmin 4 (caso não possuir)</strong><br>
+        <strong>Instale o pgAdmin 4 (se ainda não tiver)</strong><br>
         Acesse: <a href="https://www.pgadmin.org/download/">pgadmin.org/download</a><br>
         Baixe e instale conforme seu sistema operacional.
       </li>
       <li>
-        Verifique as intalações:<br>
+        Verifique as instalações:<br>
         <pre><code>psql --version
 where pgadmin4</code></pre>
       </li>
       <li>Crie um servidor local no <code>pgAdmin</code> e crie nele o banco de dados que será utilizado em seu ambiente.</li>
       <li>
-        Em seguida, eite o arquivo <a href="./.streamlit/secrets.toml">secrets.toml</a> com as credenciais de acesso ao banco:
+        Em seguida, edite o arquivo <a href="./.streamlit/secrets.toml">secrets.toml</a> com as credenciais de acesso ao banco:
         <pre>[postgres]
 host = "localhost"
 port = 5432
@@ -157,7 +147,7 @@ password = "sua_senha"</pre>
             <li>Inserindo os dados diretamente no próprio arquivo <code>.sql</code>;</li>
             <li>Ou utilizando um script <code>Python</code> com comandos <code>INSERT</code>, muitas vezes combinados com <code>SELECT</code>.</li>
           </ul>
-          <p>Desta forma a conexão com o banco de dados será estabelecido de forma segura.</p>
+          <p>Desta forma a conexão com o banco de dados será estabelecida de forma segura.</p>
       </details>
     </ol>
   <li>
